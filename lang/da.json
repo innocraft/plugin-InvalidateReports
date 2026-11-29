@@ -1,14 +1,21 @@
 {
     "InvalidateReports": {
-        "InvalidateReports": "Ugyldige rapporter",
-        "InvalidateHistoricalReports": "Ugyldige historiske rapporter",
-        "AllWebsites": "alle websteder",
+        "AllData": "alle historiske data",
         "AllSegments": "alle segmenter",
+        "AllWebsites": "alle websteder",
+        "ChooseRange": "Ingen forslag tilgængelige",
         "ChooseSegment": "Vælg segment",
         "ChooseWebsite": "Vælg hjemmeside",
-        "ChooseRange": "Ingen forslag tilgængelige",
-        "AllData": "alle historiske data",
-        "XMonths": "sidste %1$s måneder",
-        "LastMonth": "sidste måned"
+        "ConfirmInvalidation": "Vil du ugyldiggøre alle historiske rapporter for %1$s og %2$s? (Dette får Matomo til at genbehandle alle historiske rapporter, næste gang arkiveringen kører, og det kan tage lang tid.)",
+        "ExamplesCustomReports": "du har oprettet en ny %1$sbrugerdefineret rapport%2$s og vil behandle alle historiske data i den",
+        "ExamplesFunnels": "du har oprettet en ny %1$stragt%2$s og vil behandle alle historiske data i den",
+        "ExamplesRawData": "du har ændret de rå oplysninger om besøgende (for eksempel ved at %1$simportere nye besøgslogfiler%2$s) og vil have disse ændringer i rålogfilerne afspejlet i alle dine rapporter.",
+        "InvalidateAPIReturn": "API'et CoreAdminHome.invalidateArchivedReports returnerede:",
+        "InvalidateHistoricalReports": "Ugyldige historiske rapporter",
+        "InvalidateReports": "Ugyldige rapporter",
+        "InvalidationSuccess": "Rapporterne er blevet ugyldiggjort. De genbehandles, næste gang rapportarkiveringen kører.",
+        "LastMonth": "sidste måned",
+        "PageDescription": "Du kan ugyldiggøre alle historiske rapporter for en bestemt hjemmeside eller alle hjemmesider ved at klikke på knappen \"Ugyldige historiske rapporter\". Det medfører, at de genbehandles ud fra rålogfilerne, næste gang arkiveringen kører. Gennemtving genbehandling af historiske data for alle rapporter i Matomo, for eksempel når:",
+        "XMonths": "sidste %1$s måneder"
     }
 }
