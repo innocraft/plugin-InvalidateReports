@@ -1,21 +1,21 @@
 {
     "InvalidateReports": {
-        "InvalidateReports": "设置为无效报告",
-        "InvalidateHistoricalReports": "使得历史报告无效",
-        "PageDescription": "您可以点击“使历史报告无效”按钮，以使特定网站或所有网站的历史报告无效。下次运行归档时，将从原始日志中对它们进行重新处理。强制Matomo重新处理所有报告的历史数据，例如在以下情况下：",
+        "AllData": "所有历史数据",
+        "AllSegments": "所有细分",
+        "AllWebsites": "所有网站",
+        "ChooseRange": "选择数据失效的时间",
+        "ChooseSegment": "选择区间",
+        "ChooseWebsite": "选择网站",
+        "ConfirmInvalidation": "要将 %1$s 和 %2$s 的所有历史报表设为失效吗？（这会使 Matomo 在下次运行归档时重新处理所有历史报表，可能需要很长时间。）",
         "ExamplesCustomReports": "您创建了一个新的%1$s自定义报告%2$s并希望处理所有历史数据",
         "ExamplesFunnels": "您创建了一个新的%1$s漏斗%2$s并希望处理所有历史数据",
         "ExamplesRawData": "您已经修改了原始访问者信息（例如，通过%1$s导入新的访客日志%2$s）并希望这些原始日志的更改反映在所有报告中。",
-        "AllWebsites": "所有网站",
-        "AllSegments": "所有细分",
-        "ChooseSegment": "选择区间",
-        "ChooseWebsite": "选择网站",
-        "ChooseRange": "选择数据失效的时间",
-        "AllData": "所有历史数据",
-        "XMonths": "最近%1$s个月",
-        "LastMonth": "上个月",
-        "InvalidationSuccess": "报告已成功无效。 下次运行报告归档时，将重新处理这些报告。",
         "InvalidateAPIReturn": "返回了CoreAdminHome.invalidateArchivedReports API：",
-        "ConfirmInvalidation": "您将使所有历史报告失效，这将导致Matomo在下次运行存档时重新处理所有历史报告。 下一次存档运行时，重新处理所有历史报告可能会花费很长时间。 您确定要使%1$s和%2$s的所有历史报告都无效吗？"
+        "InvalidateHistoricalReports": "使得历史报告无效",
+        "InvalidateReports": "设置为无效报告",
+        "InvalidationSuccess": "报表已失效。下次运行报表归档时将重新处理这些报表。",
+        "LastMonth": "上个月",
+        "PageDescription": "您可以点击“使历史报告无效”按钮，以使特定网站或所有网站的历史报告无效。下次运行归档时，将从原始日志中对它们进行重新处理。强制Matomo重新处理所有报告的历史数据，例如在以下情况下：",
+        "XMonths": "最近%1$s个月"
     }
 }
