@@ -1,7 +1,21 @@
 {
     "InvalidateReports": {
+        "AllData": "tất cả dữ liệu lịch sử",
+        "AllSegments": "tất cả phân đoạn",
         "AllWebsites": "Tất cả các website",
+        "ChooseRange": "Chọn phạm vi dữ liệu quá khứ cần đánh dấu để xử lý lại",
         "ChooseSegment": "Chọn khung",
-        "ChooseWebsite": "Chọn website"
+        "ChooseWebsite": "Chọn website",
+        "ConfirmInvalidation": "Đánh dấu tất cả báo cáo lịch sử cho %1$s và %2$s để xử lý lại? (Thao tác này khiến Matomo xử lý lại tất cả báo cáo lịch sử trong lần tổng hợp tiếp theo và có thể mất nhiều thời gian.)",
+        "ExamplesCustomReports": "bạn đã tạo %1$sBáo cáo tùy chỉnh%2$s mới và muốn xử lý tất cả dữ liệu lịch sử trong báo cáo đó",
+        "ExamplesFunnels": "bạn đã tạo %1$sPhễu%2$s mới và muốn xử lý tất cả dữ liệu lịch sử trong phễu đó",
+        "ExamplesRawData": "bạn đã sửa thông tin khách truy cập thô (ví dụ bằng cách %1$snhập nhật ký khách truy cập mới%2$s) và muốn các thay đổi trong nhật ký thô được phản ánh trong tất cả báo cáo.",
+        "InvalidateAPIReturn": "API CoreAdminHome.invalidateArchivedReports trả về:",
+        "InvalidateHistoricalReports": "Đánh dấu báo cáo lịch sử để xử lý lại",
+        "InvalidateReports": "Đánh dấu báo cáo để xử lý lại",
+        "InvalidationSuccess": "Các báo cáo đã được đánh dấu để xử lý lại. Chúng sẽ được xử lý lại trong lần tổng hợp báo cáo tiếp theo.",
+        "LastMonth": "tháng trước",
+        "PageDescription": "Bạn có thể đánh dấu tất cả báo cáo lịch sử của một trang web cụ thể hoặc tất cả trang web để xử lý lại bằng cách nhấp nút \"Đánh dấu báo cáo lịch sử để xử lý lại\". Các báo cáo sẽ được xử lý lại từ nhật ký thô trong lần tổng hợp báo cáo tiếp theo. Buộc Matomo xử lý lại dữ liệu lịch sử cho tất cả báo cáo, chẳng hạn khi:",
+        "XMonths": "%1$s tháng gần nhất"
     }
 }
