@@ -1,7 +1,21 @@
 {
     "InvalidateReports": {
+        "AllData": "kõik varasemad andmed",
+        "AllSegments": "kõik segmendid",
         "AllWebsites": "kõik veebilehed",
+        "ChooseRange": "Vali, kui kaugele tagasiulatuvalt andmed kehtetuks muuta",
         "ChooseSegment": "Vali segment",
-        "ChooseWebsite": "Vali veebileht"
+        "ChooseWebsite": "Vali veebileht",
+        "ConfirmInvalidation": "Kas muuta kõik varasemad aruanded kehtetuks (%1$s ja %2$s)? (See paneb Matomo järgmisel arhiveerimisel kõiki varasemaid aruandeid uuesti töötlema ja võib võtta kaua aega.)",
+        "ExamplesCustomReports": "oled loonud uue %1$skohandatud aruande%2$s ja soovid selles kõiki varasemaid andmeid töödelda",
+        "ExamplesFunnels": "oled loonud uue %1$slehtri%2$s ja soovid selles kõiki varasemaid andmeid töödelda",
+        "ExamplesRawData": "oled muutnud külastajate algandmeid (näiteks %1$simportinud uusi külastusloge%2$s) ja soovid, et need logimuudatused kajastuksid kõigis sinu aruannetes.",
+        "InvalidateAPIReturn": "API CoreAdminHome.invalidateArchivedReports tagastas:",
+        "InvalidateHistoricalReports": "Muuda varasemad aruanded kehtetuks",
+        "InvalidateReports": "Muuda aruanded kehtetuks",
+        "InvalidationSuccess": "Aruanded on muudetud kehtetuks. Need töödeldakse järgmisel aruannete arhiveerimisel uuesti.",
+        "LastMonth": "eelmine kuu",
+        "PageDescription": "Saad muuta ühe või kõigi veebilehtede kõik varasemad aruanded kehtetuks, klõpsates nuppu „Muuda varasemad aruanded kehtetuks“. Järgmisel arhiveerimisel töödeldakse need algsete logide põhjal uuesti. Sunni Matomot kõigi aruannete varasemaid andmeid uuesti töötlema näiteks siis, kui:",
+        "XMonths": "viimased %1$s kuud"
     }
 }
