@@ -1,6 +1,21 @@
 {
     "InvalidateReports": {
+        "AllData": "az összes korábbi adat",
+        "AllSegments": "az összes szegmens",
+        "AllWebsites": "az összes webhely",
+        "ChooseRange": "Válassza ki, milyen időtávra visszamenőleg érvényteleníti az adatokat",
         "ChooseSegment": "Válasszon szegmenst",
-        "ChooseWebsite": "Válassz weboldalt"
+        "ChooseWebsite": "Válassz weboldalt",
+        "ConfirmInvalidation": "Érvényteleníti az összes korábbi jelentést a következőkhöz: %1$s és %2$s? (A Matomo a következő archiváláskor újrafeldolgozza az összes korábbi jelentést, ami hosszú időt vehet igénybe.)",
+        "ExamplesCustomReports": "új %1$segyéni jelentést%2$s hozott létre, és az összes korábbi adatot fel szeretné dolgozni benne",
+        "ExamplesFunnels": "új %1$stölcsért%2$s hozott létre, és az összes korábbi adatot fel szeretné dolgozni benne",
+        "ExamplesRawData": "módosította a nyers látogatói adatokat, például %1$súj látogatói naplók importálásával%2$s, és szeretné, hogy ezek a változások minden jelentésében megjelenjenek.",
+        "InvalidateAPIReturn": "A CoreAdminHome.invalidateArchivedReports API válasza:",
+        "InvalidateHistoricalReports": "Korábbi jelentések érvénytelenítése",
+        "InvalidateReports": "Jelentések érvénytelenítése",
+        "InvalidationSuccess": "A jelentések érvénytelenítve lettek. A következő jelentésarchiváláskor újrafeldolgozásra kerülnek.",
+        "LastMonth": "az elmúlt hónap",
+        "PageDescription": "A „Korábbi jelentések érvénytelenítése” gombra kattintva érvénytelenítheti egy adott webhely vagy az összes webhely korábbi jelentéseit. A következő archiváláskor ezek a nyers naplókból újrafeldolgozásra kerülnek. A Matomo összes jelentésének korábbi adatait például a következő esetekben érdemes újrafeldolgoztatni:",
+        "XMonths": "az elmúlt %1$s hónap"
     }
 }
