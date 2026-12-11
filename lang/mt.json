@@ -1,1 +1,21 @@
-{}
+{
+    "InvalidateReports": {
+        "AllData": "id-data storika kollha",
+        "AllSegments": "is-segmenti kollha",
+        "AllWebsites": "is-siti web kollha",
+        "ChooseRange": "Agħżel sa kemm lura trid tinvalida d-data",
+        "ChooseSegment": "Agħżel segment",
+        "ChooseWebsite": "Agħżel sit web",
+        "ConfirmInvalidation": "Tinvalida r-rapporti storiċi kollha għal %1$s u %2$s? (Dan iġiegħel lil Matomo jerġa' jipproċessa r-rapporti storiċi kollha d-darba li jmiss li jitħaddem l-arkivjar, u dan jista' jieħu ħafna żmien.)",
+        "ExamplesCustomReports": "ħloqt %1$sRapport Personalizzat%2$s ġdid u trid tipproċessa fih id-data storika kollha",
+        "ExamplesFunnels": "ħloqt %1$sFunnel%2$s ġdid u trid tipproċessa fih id-data storika kollha",
+        "ExamplesRawData": "immodifikajt l-informazzjoni mhux ipproċessata tal-viżitaturi (pereżempju billi %1$simportajt reġistri ġodda tal-viżitaturi%2$s) u trid li dawn il-bidliet fir-reġistri mhux ipproċessati jidhru fir-rapporti kollha tiegħek.",
+        "InvalidateAPIReturn": "L-API CoreAdminHome.invalidateArchivedReports irritornat:",
+        "InvalidateHistoricalReports": "Invalida r-rapporti storiċi",
+        "InvalidateReports": "Invalida r-rapporti",
+        "InvalidationSuccess": "Ir-rapporti ġew invalidati. Se jerġgħu jiġu pproċessati d-darba li jmiss li jitħaddem l-arkivjar tar-rapporti.",
+        "LastMonth": "ix-xahar li għadda",
+        "PageDescription": "Tista' tinvalida r-rapporti storiċi kollha għal sit web speċifiku jew għas-siti web kollha billi tikklikkja l-buttuna \"Invalida r-rapporti storiċi\". Dan jerġa' jipproċessahom mir-reġistri mhux ipproċessati d-darba li jmiss li jitħaddem l-arkivjar. Ġiegħel lil Matomo jerġa' jipproċessa d-data storika għar-rapporti kollha, pereżempju meta:",
+        "XMonths": "l-aħħar %1$s xhur"
+    }
+}
