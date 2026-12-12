@@ -6,14 +6,16 @@
         "ChooseRange": "Wybierz jak daleko wstecz anulować dane",
         "ChooseSegment": "Wybierz segment",
         "ChooseWebsite": "Wybierz stronę",
+        "ConfirmInvalidation": "Anulować wszystkie historyczne raporty dla %1$s i %2$s? (Spowoduje to ponowne przetworzenie wszystkich historycznych raportów przez Matomo podczas następnego uruchomienia archiwizacji, co może zająć dużo czasu.)",
         "ExamplesCustomReports": "stworzyłeś nowy %1$sSpersonalizowany Raport%2$s i chcesz przetworzyć wszystkie znajdujące się w nim historyczne dane",
         "ExamplesFunnels": "stworzyłeś nową %1$sŚcieżkę (lejek)%2$s i chcesz przetworzyć wszystkie znajdujące się w nim historyczne dane",
-        "ExamplesRawData": "zmodyfikowałeś/aś nieprzetworzone informacje o odwiedzających (na przykład poprzez %1$simport nowych logów odwiedzających%2$s z przeszłości) i chcesz aby te zmiany były odzwierciedlone we wszystkich Twoich raportach.",
+        "ExamplesRawData": "zmodyfikowano nieprzetworzone informacje o odwiedzających (na przykład przez %1$szaimportowanie nowych dzienników odwiedzających%2$s) i chcesz, aby te zmiany w nieprzetworzonych dziennikach były odzwierciedlone we wszystkich Twoich raportach.",
         "InvalidateAPIReturn": "API CoreAdminHome.invalidateArchivedReports zwróciło:",
         "InvalidateHistoricalReports": "Anuluj historyczne raporty",
         "InvalidateReports": "Anuluj raporty",
         "InvalidationSuccess": "Raporty zostały pomyślnie anulowane. Zostaną one ponownie przetworzone podczas kolejnego wywołania archiwizacji.",
         "LastMonth": "ostatni miesiąc",
+        "PageDescription": "Możesz anulować wszystkie historyczne raporty dla wybranego serwisu lub wszystkich serwisów, klikając przycisk \"Anuluj historyczne raporty\". Spowoduje to ich ponowne przetworzenie z nieprzetworzonych dzienników podczas następnego uruchomienia archiwizacji. Wymuś w Matomo ponowne przetworzenie danych historycznych dla wszystkich raportów, na przykład gdy:",
         "XMonths": "ostatnie %1$s miesiące/ęcy"
     }
 }

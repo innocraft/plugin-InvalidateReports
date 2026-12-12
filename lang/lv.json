@@ -1,6 +1,21 @@
 {
     "InvalidateReports": {
+        "AllData": "visi vēsturiskie dati",
+        "AllSegments": "visi segmenti",
+        "AllWebsites": "visas vietnes",
+        "ChooseRange": "Izvēlieties, cik senus datus atzīt par nederīgiem",
         "ChooseSegment": "Izvēlies segmentu",
-        "ChooseWebsite": "Izvēlieties lapu"
+        "ChooseWebsite": "Izvēlieties lapu",
+        "ConfirmInvalidation": "Atzīt visus vēsturiskos ziņojumus par nederīgiem šiem vienumiem: %1$s un %2$s? (Tas liks Matomo nākamajā arhivēšanas reizē atkārtoti apstrādāt visus vēsturiskos ziņojumus, un tas var aizņemt ilgu laiku.)",
+        "ExamplesCustomReports": "izveidojāt jaunu %1$spielāgotu ziņojumu%2$s un vēlaties tajā apstrādāt visus vēsturiskos datus",
+        "ExamplesFunnels": "izveidojāt jaunu %1$spiltuvi%2$s un vēlaties tajā apstrādāt visus vēsturiskos datus",
+        "ExamplesRawData": "mainījāt neapstrādāto apmeklētāju informāciju (piemēram, %1$simportējot jaunus apmeklētāju žurnālus%2$s) un vēlaties, lai šīs neapstrādāto žurnālu izmaiņas būtu atspoguļotas visos ziņojumos.",
+        "InvalidateAPIReturn": "API CoreAdminHome.invalidateArchivedReports atgrieza:",
+        "InvalidateHistoricalReports": "Atzīt vēsturiskos ziņojumus par nederīgiem",
+        "InvalidateReports": "Atzīt ziņojumus par nederīgiem",
+        "InvalidationSuccess": "Ziņojumi ir atzīti par nederīgiem. Nākamajā ziņojumu arhivēšanas reizē tie tiks atkārtoti apstrādāti.",
+        "LastMonth": "pagājušais mēnesis",
+        "PageDescription": "Varat atzīt visus konkrētas vietnes vai visu vietņu vēsturiskos ziņojumus par nederīgiem, noklikšķinot uz pogas \"Atzīt vēsturiskos ziņojumus par nederīgiem\". Nākamajā arhivēšanas reizē tie tiks atkārtoti apstrādāti no neapstrādātajiem žurnāliem. Lieciet Matomo atkārtoti apstrādāt visu ziņojumu vēsturiskos datus, piemēram, šādos gadījumos:",
+        "XMonths": "pēdējie %1$s mēneši"
     }
 }
