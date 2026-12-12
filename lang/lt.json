@@ -1,5 +1,21 @@
 {
     "InvalidateReports": {
-        "ChooseWebsite": "Pasirinkti svetainę"
+        "AllData": "visi ankstesnių laikotarpių duomenys",
+        "AllSegments": "visi segmentai",
+        "AllWebsites": "visos svetainės",
+        "ChooseRange": "Pasirinkite, kiek senus duomenis pažymėti negaliojančiais",
+        "ChooseSegment": "Pasirinkite segmentą",
+        "ChooseWebsite": "Pasirinkti svetainę",
+        "ConfirmInvalidation": "Pažymėti visas ankstesnių laikotarpių ataskaitas negaliojančiomis pasirinkimams „%1$s“ ir „%2$s“? (Kitą kartą vykdant archyvavimą Matomo iš naujo apdoros visas ankstesnių laikotarpių ataskaitas. Tai gali užtrukti ilgai.)",
+        "ExamplesCustomReports": "sukūrėte naują %1$spasirinktinę ataskaitą%2$s ir norite joje apdoroti visus ankstesnių laikotarpių duomenis",
+        "ExamplesFunnels": "sukūrėte naują %1$spiltuvėlį%2$s ir norite jame apdoroti visus ankstesnių laikotarpių duomenis",
+        "ExamplesRawData": "pakeitėte neapdorotą lankytojų informaciją (pavyzdžiui, %1$simportavote naujus lankytojų žurnalus%2$s) ir norite, kad šie neapdorotų žurnalų pakeitimai atsispindėtų visose ataskaitose.",
+        "InvalidateAPIReturn": "CoreAdminHome.invalidateArchivedReports API grąžino:",
+        "InvalidateHistoricalReports": "Pažymėti ankstesnių laikotarpių ataskaitas negaliojančiomis",
+        "InvalidateReports": "Pažymėti ataskaitas negaliojančiomis",
+        "InvalidationSuccess": "Ataskaitos pažymėtos negaliojančiomis. Kitą kartą vykdant ataskaitų archyvavimą jos bus apdorotos iš naujo.",
+        "LastMonth": "praėjęs mėnuo",
+        "PageDescription": "Spustelėję mygtuką „Pažymėti ankstesnių laikotarpių ataskaitas negaliojančiomis“, galite pažymėti visas konkrečios arba visų svetainių ankstesnių laikotarpių ataskaitas negaliojančiomis. Kitą kartą vykdant archyvavimą jos bus iš naujo apdorotos pagal neapdorotus žurnalus. Priverskite Matomo iš naujo apdoroti visų ataskaitų ankstesnių laikotarpių duomenis, pavyzdžiui, kai:",
+        "XMonths": "pastarieji mėnesiai (skaičius: %1$s)"
     }
 }
