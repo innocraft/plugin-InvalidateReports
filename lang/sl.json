@@ -1,6 +1,21 @@
 {
     "InvalidateReports": {
+        "AllData": "vsi zgodovinski podatki",
+        "AllSegments": "vsi segmenti",
+        "AllWebsites": "vsa spletna mesta",
+        "ChooseRange": "Izberite, za koliko časa nazaj želite razveljaviti podatke",
         "ChooseSegment": "Izberi segment",
-        "ChooseWebsite": "Izberite spletno stran"
+        "ChooseWebsite": "Izberite spletno stran",
+        "ConfirmInvalidation": "Ali želite razveljaviti vsa zgodovinska poročila za %1$s in %2$s? (Matomo bo ob naslednjem arhiviranju znova obdelal vsa zgodovinska poročila, kar lahko traja dolgo.)",
+        "ExamplesCustomReports": "ustvarite novo %1$sporočilo po meri%2$s in želite v njem obdelati vse zgodovinske podatke",
+        "ExamplesFunnels": "ustvarite nov %1$slijak%2$s in želite v njem obdelati vse zgodovinske podatke",
+        "ExamplesRawData": "spremenite neobdelane podatke o obiskovalcih (na primer z %1$suvozom novih dnevnikov obiskovalcev%2$s) in želite te spremembe prikazati v vseh poročilih.",
+        "InvalidateAPIReturn": "API CoreAdminHome.invalidateArchivedReports je vrnil:",
+        "InvalidateHistoricalReports": "Razveljavi zgodovinska poročila",
+        "InvalidateReports": "Razveljavi poročila",
+        "InvalidationSuccess": "Poročila so razveljavljena. Ob naslednjem arhiviranju poročil bodo znova obdelana.",
+        "LastMonth": "prejšnji mesec",
+        "PageDescription": "S klikom na gumb \"Razveljavi zgodovinska poročila\" lahko razveljavite vsa zgodovinska poročila za določeno spletno mesto ali vsa spletna mesta. Ob naslednjem arhiviranju bodo znova obdelana iz neobdelanih dnevnikov. Ponovno obdelavo zgodovinskih podatkov za vsa poročila lahko v sistemu Matomo sprožite na primer, ko:",
+        "XMonths": "zadnje obdobje (število mesecev: %1$s)"
     }
 }
