@@ -1,5 +1,21 @@
 {
     "InvalidateReports": {
-        "ChooseWebsite": "Veldu vef"
+        "AllData": "öll söguleg gögn",
+        "AllSegments": "allir gagnahlutar",
+        "AllWebsites": "allir vefir",
+        "ChooseRange": "Veldu hversu langt aftur í tímann á að ógilda gögn",
+        "ChooseSegment": "Veldu gagnahluta",
+        "ChooseWebsite": "Veldu vef",
+        "ConfirmInvalidation": "Ógilda allar sögulegar skýrslur fyrir %1$s og %2$s? (Þá vinnur Matomo allar sögulegar skýrslur aftur næst þegar geymsluvinnsla keyrir og það getur tekið langan tíma.)",
+        "ExamplesCustomReports": "þú bjóst til nýja %1$ssérsniðna skýrslu%2$s og vilt vinna öll söguleg gögn í henni",
+        "ExamplesFunnels": "þú bjóst til nýja %1$strekt%2$s og vilt vinna öll söguleg gögn í henni",
+        "ExamplesRawData": "þú hefur breytt hrágögnum um gesti (til dæmis með því að %1$sflytja inn nýjar annálaskrár gesta%2$s) og vilt að þessar breytingar á hrágögnunum endurspeglist í öllum skýrslunum þínum.",
+        "InvalidateAPIReturn": "CoreAdminHome.invalidateArchivedReports API skilaði:",
+        "InvalidateHistoricalReports": "Ógilda sögulegar skýrslur",
+        "InvalidateReports": "Ógilda skýrslur",
+        "InvalidationSuccess": "Skýrslur hafa verið ógiltar. Þær verða unnar aftur næst þegar geymsluvinnsla skýrslna keyrir.",
+        "LastMonth": "síðasti mánuður",
+        "PageDescription": "Þú getur ógilt allar sögulegar skýrslur fyrir tiltekinn vef eða alla vefi með því að smella á hnappinn \"Ógilda sögulegar skýrslur\". Þá eru þær unnar aftur úr hrágögnunum næst þegar geymsluvinnsla keyrir. Láttu Matomo vinna söguleg gögn allra skýrslna aftur, til dæmis þegar:",
+        "XMonths": "síðustu %1$s mánuðir"
     }
 }

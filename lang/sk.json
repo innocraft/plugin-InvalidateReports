@@ -1,6 +1,21 @@
 {
     "InvalidateReports": {
+        "AllData": "všetky historické údaje",
+        "AllSegments": "všetky segmenty",
+        "AllWebsites": "všetky weby",
+        "ChooseRange": "Vyberte, ako ďaleko do minulosti sa majú údaje zneplatniť",
         "ChooseSegment": "Vyberte segment",
-        "ChooseWebsite": "Vyberte si web"
+        "ChooseWebsite": "Vyberte si web",
+        "ConfirmInvalidation": "Zneplatniť všetky historické reporty pre %1$s a %2$s? (Matomo pri ďalšom spustení archivácie znova spracuje všetky historické reporty, čo môže trvať dlho.)",
+        "ExamplesCustomReports": "vytvoríte nový %1$svlastný report%2$s a chcete v ňom spracovať všetky historické údaje",
+        "ExamplesFunnels": "vytvoríte nový %1$slievik%2$s a chcete v ňom spracovať všetky historické údaje",
+        "ExamplesRawData": "upravíte nespracované informácie o návštevníkoch (napríklad %1$simportovaním nových záznamov návštevníkov%2$s) a chcete, aby sa tieto zmeny prejavili vo všetkých reportoch.",
+        "InvalidateAPIReturn": "API CoreAdminHome.invalidateArchivedReports vrátilo:",
+        "InvalidateHistoricalReports": "Zneplatniť historické reporty",
+        "InvalidateReports": "Zneplatniť reporty",
+        "InvalidationSuccess": "Reporty boli zneplatnené. Znova sa spracujú pri ďalšom spustení archivácie reportov.",
+        "LastMonth": "posledný mesiac",
+        "PageDescription": "Kliknutím na tlačidlo „Zneplatniť historické reporty“ môžete zneplatniť všetky historické reporty konkrétneho webu alebo všetkých webov. Pri ďalšom spustení archivácie sa znova spracujú z nespracovaných záznamov. Vynúťte opätovné spracovanie historických údajov pre všetky reporty napríklad vtedy, keď:",
+        "XMonths": "posledných %1$s mesiacov"
     }
 }
