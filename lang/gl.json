@@ -1,1 +1,21 @@
-{}
+{
+    "InvalidateReports": {
+        "AllData": "todos os datos históricos",
+        "AllSegments": "todos os segmentos",
+        "AllWebsites": "todos os sitios web",
+        "ChooseRange": "Escolla ata cando se invalidan os datos cara atrás",
+        "ChooseSegment": "Escoller un segmento",
+        "ChooseWebsite": "Escoller un sitio web",
+        "ConfirmInvalidation": "Invalidar todos os informes históricos de %1$s e %2$s? (Isto fai que Matomo procese de novo todos os informes históricos a próxima vez que se execute o arquivado, o que pode levar moito tempo.)",
+        "ExamplesCustomReports": "creou un novo %1$sinforme personalizado%2$s e quere procesar nel todos os datos históricos",
+        "ExamplesFunnels": "creou un novo %1$sfunil%2$s e quere procesar nel todos os datos históricos",
+        "ExamplesRawData": "modificou a información en bruto dos visitantes (por exemplo, %1$simportando novos rexistros de visitantes%2$s) e quere que estes cambios se reflictan en todos os seus informes.",
+        "InvalidateAPIReturn": "A API CoreAdminHome.invalidateArchivedReports devolveu:",
+        "InvalidateHistoricalReports": "Invalidar os informes históricos",
+        "InvalidateReports": "Invalidar os informes",
+        "InvalidationSuccess": "Invalidáronse os informes. Procesaranse de novo a próxima vez que se execute o arquivado dos informes.",
+        "LastMonth": "mes pasado",
+        "PageDescription": "Pode invalidar todos os informes históricos dun sitio web concreto ou de todos premendo no botón \"Invalidar os informes históricos\". Isto procésaos de novo a partir dos rexistros en bruto a próxima vez que se execute o arquivado. Force Matomo a procesar de novo os datos históricos de todos os informes, por exemplo, cando:",
+        "XMonths": "últimos %1$s meses"
+    }
+}
